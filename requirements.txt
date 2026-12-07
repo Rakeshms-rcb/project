@@ -1,0 +1,20 @@
+numpy>=1.24
+pandas>=2.0
+pillow>=10.0
+scipy>=1.11
+scikit-learn>=1.3
+scikit-image>=0.22
+opencv-python-headless>=4.8
+imagehash>=4.3
+faiss-cpu>=1.7.4
+tqdm>=4.66
+matplotlib>=3.8
+flask>=3.0
+flask-cors>=4.0
+pytest>=8.0
+# --- only needed for real (non-demo) pretrained backbones ---
+torch>=2.1
+torchvision>=0.16
+open_clip_torch>=2.24      # CLIP, SigLIP
+timm>=0.9                  # DINOv2, ConvNeXt
+medmnist>=3.0              # only for the medical dataset (MedMNIST, auto-download)

@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Datasets and generated audit outputs (preserve structure & README)
+data/*
+!data/README.md
+outputs/*
+!outputs/.gitkeep
+
+# OS and editor metadata
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

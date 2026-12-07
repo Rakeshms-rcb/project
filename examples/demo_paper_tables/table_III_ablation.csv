@@ -1,0 +1,15 @@
+config,method,precision,recall,f1
+resnet,heuristic,10.6,92.6,19.0
+resnet,learned,91.1,88.9,90.0
+vit,heuristic,9.1,91.4,16.6
+vit,learned,87.8,88.9,88.3
+clip,heuristic,9.9,97.5,18.0
+clip,learned,89.7,86.4,88.1
+resnet+vit,heuristic,29.6,90.1,44.5
+resnet+vit,learned,88.5,95.1,91.7
+resnet+clip,heuristic,43.6,92.6,59.3
+resnet+clip,learned,90.2,91.4,90.8
+vit+clip,heuristic,29.8,91.4,45.0
+vit+clip,learned,90.0,88.9,89.4
+resnet+vit+clip,heuristic,57.0,90.1,69.9
+resnet+vit+clip,learned,90.4,92.6,91.5
